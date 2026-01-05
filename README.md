@@ -1,6 +1,6 @@
 ## 🏗️ System Architecture
 
-The application is orchestrated using **Docker Compose**, separating concerns into two main services:
+The application is orchestrated using **Docker Compose**:
 
 * **Frontend (React):** Served via Nginx on port `3000`.
 * **Backend (Flask):** API handling image processing, ZIP generation, and MJPEG streaming on port `5000`.
@@ -12,7 +12,7 @@ The application is orchestrated using **Docker Compose**, separating concerns in
 ## 🚀 Quick Start
 
 ### 1. Prerequisites
-Ensure you have installed and running.
+Ensure you have installed Docker Desktop and is running.
 Install 
 1. [Docker Desktop](https://www.docker.com/products/docker-desktop/) (Windows/Mac) or Docker Engine (Linux).
 2. Docker Compose (included with Docker Desktop).
